@@ -1,8 +1,8 @@
 {
   "meta": {
-    "run_id": "20261129T233516Z-023311b0",
-    "generated_utc": "2026-11-29T23:36:18.721871+00:00",
-    "as_of": "2026-11-29",
+    "run_id": "20261130T175804Z-84874078",
+    "generated_utc": "2026-11-30T17:59:22.878661+00:00",
+    "as_of": "2026-11-30",
     "schema_version": 3,
     "sources_live": 7,
     "sources_seeded": 3,
@@ -16,11 +16,11 @@
       "market_baseline": 0.0
     },
     "observation_age_h": {
-      "oni_observed": 1823.6,
-      "weekly_nino": 455.6,
-      "ensemble_plume": 3647.6,
+      "oni_observed": 1842.0,
+      "weekly_nino": 138.0,
+      "ensemble_plume": 3666.0,
       "historical_analogs": null,
-      "market_baseline": 3047.6
+      "market_baseline": 3066.0
     },
     "dataset_provenance": {
       "oni_observed": "live",
@@ -32,12 +32,12 @@
     "alert_counts": {
       "incident": 2,
       "standing": 1,
-      "configuration": 2
+      "configuration": 1
     },
     "metrics": {
-      "run_id": "20261129T233516Z-023311b0",
-      "started_utc": "2026-11-29T23:35:16.317574+00:00",
-      "finished_utc": "2026-11-29T23:36:18.746791+00:00",
+      "run_id": "20261130T175804Z-84874078",
+      "started_utc": "2026-11-30T17:58:04.462076+00:00",
+      "finished_utc": "2026-11-30T17:59:22.895101+00:00",
       "sources_attempted": 20,
       "sources_live": 7,
       "sources_seeded": 3,
@@ -49,25 +49,19 @@
           "severity": "incident",
           "code": "observation_critically_stale",
           "title": "Observation critically stale: ensemble_plume",
-          "detail": "The newest measurement is 152 days old, past the 75-day limit. The feed may be reachable and still not publishing."
+          "detail": "The newest measurement is 153 days old, past the 75-day limit. The feed may be reachable and still not publishing."
         },
         {
           "severity": "incident",
           "code": "observation_critically_stale",
           "title": "Observation critically stale: market_baseline",
-          "detail": "The newest measurement is 127 days old, past the 14-day limit. The feed may be reachable and still not publishing."
+          "detail": "The newest measurement is 128 days old, past the 14-day limit. The feed may be reachable and still not publishing."
         },
         {
           "severity": "standing",
           "code": "extrapolation_regime",
           "title": "Extrapolation regime (3.60 degC)",
           "detail": "The forecast median exceeds 2.8 degC, above which teleconnection composites have no observational grounding -- no event this large has been recorded. Every impact layer already carries a 35% confidence penalty. This is a property of the event, not a fault: it will not clear."
-        },
-        {
-          "severity": "configuration",
-          "code": "observation_ageing",
-          "title": "Observation ageing: weekly_nino",
-          "detail": "Newest measurement is 19 days old (10-day soft limit). Normal for a product with a long publication lag; worth checking otherwise."
         },
         {
           "severity": "configuration",
@@ -84,11 +78,11 @@
         "market_baseline": 0.0
       },
       "observation_age_h": {
-        "oni_observed": 1823.6,
-        "weekly_nino": 455.6,
-        "ensemble_plume": 3647.6,
+        "oni_observed": 1842.0,
+        "weekly_nino": 138.0,
+        "ensemble_plume": 3666.0,
         "historical_analogs": null,
-        "market_baseline": 3047.6
+        "market_baseline": 3066.0
       },
       "dataset_provenance": {
         "oni_observed": "live",
@@ -135,17 +129,17 @@
     }
   },
   "state": {
-    "as_of": "2026-11-29",
+    "as_of": "2026-11-30",
     "current_oni": 2.46,
     "current_oni_season": "ASO 2026",
-    "current_weekly_nino34": 3.2,
+    "current_weekly_nino34": 3.4,
     "category": "very_strong",
     "alert_status": "El Nino Advisory",
     "peak_median": 3.6,
     "peak_p10": 2.8,
     "peak_p90": 4.4,
     "peak_centre": "2026-12-15",
-    "days_to_peak": 16,
+    "days_to_peak": 15,
     "prob_super": 0.960976619562441,
     "prob_exceed_record": 0.91,
     "n_models": 14,
@@ -8550,25 +8544,19 @@
       "severity": "incident",
       "code": "observation_critically_stale",
       "title": "Observation critically stale: ensemble_plume",
-      "detail": "The newest measurement is 152 days old, past the 75-day limit. The feed may be reachable and still not publishing."
+      "detail": "The newest measurement is 153 days old, past the 75-day limit. The feed may be reachable and still not publishing."
     },
     {
       "severity": "incident",
       "code": "observation_critically_stale",
       "title": "Observation critically stale: market_baseline",
-      "detail": "The newest measurement is 127 days old, past the 14-day limit. The feed may be reachable and still not publishing."
+      "detail": "The newest measurement is 128 days old, past the 14-day limit. The feed may be reachable and still not publishing."
     },
     {
       "severity": "standing",
       "code": "extrapolation_regime",
       "title": "Extrapolation regime (3.60 degC)",
       "detail": "The forecast median exceeds 2.8 degC, above which teleconnection composites have no observational grounding -- no event this large has been recorded. Every impact layer already carries a 35% confidence penalty. This is a property of the event, not a fault: it will not clear."
-    },
-    {
-      "severity": "configuration",
-      "code": "observation_ageing",
-      "title": "Observation ageing: weekly_nino",
-      "detail": "Newest measurement is 19 days old (10-day soft limit). Normal for a product with a long publication lag; worth checking otherwise."
     },
     {
       "severity": "configuration",
