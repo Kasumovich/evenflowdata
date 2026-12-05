@@ -1,26 +1,26 @@
 {
   "meta": {
-    "run_id": "20261204T140951Z-c1d4e09b",
-    "generated_utc": "2026-12-04T14:34:18.968741+00:00",
-    "as_of": "2026-12-04",
+    "run_id": "20261205T002656Z-530199cb",
+    "generated_utc": "2026-12-05T00:51:13.799799+00:00",
+    "as_of": "2026-12-05",
     "schema_version": 3,
     "sources_live": 5,
     "sources_seeded": 3,
     "sources_dormant": 10,
     "sources_failed": 5,
     "data_latency_h": {
-      "oni_observed": 0.41,
-      "weekly_nino": 0.41,
+      "oni_observed": 0.4,
+      "weekly_nino": 0.4,
       "ensemble_plume": 0.0,
       "historical_analogs": 0.0,
       "market_baseline": 0.0
     },
     "observation_age_h": {
-      "oni_observed": 1214.6,
-      "weekly_nino": 230.6,
-      "ensemble_plume": 3758.6,
+      "oni_observed": 1224.9,
+      "weekly_nino": 240.9,
+      "ensemble_plume": 3768.9,
       "historical_analogs": null,
-      "market_baseline": 3158.6
+      "market_baseline": 3168.9
     },
     "dataset_provenance": {
       "oni_observed": "live",
@@ -32,12 +32,12 @@
     "alert_counts": {
       "incident": 2,
       "standing": 1,
-      "configuration": 1
+      "configuration": 2
     },
     "metrics": {
-      "run_id": "20261204T140951Z-c1d4e09b",
-      "started_utc": "2026-12-04T14:09:51.518795+00:00",
-      "finished_utc": "2026-12-04T14:34:18.979649+00:00",
+      "run_id": "20261205T002656Z-530199cb",
+      "started_utc": "2026-12-05T00:26:56.242821+00:00",
+      "finished_utc": "2026-12-05T00:51:13.827081+00:00",
       "sources_attempted": 20,
       "sources_live": 5,
       "sources_seeded": 3,
@@ -65,24 +65,30 @@
         },
         {
           "severity": "configuration",
+          "code": "observation_ageing",
+          "title": "Observation ageing: weekly_nino",
+          "detail": "Newest measurement is 10 days old (10-day soft limit). Normal for a product with a long publication lag; worth checking otherwise."
+        },
+        {
+          "severity": "configuration",
           "code": "critical_sources_dormant",
           "title": "Ensemble sources not credentialed: nmme",
           "detail": "These are the per-member forecast feeds. Until they are credentialed the monthly plume is reconstructed from published summary statistics rather than read from model output. Not a failure -- they have never run here."
         }
       ],
       "data_latency_h": {
-        "oni_observed": 0.41,
-        "weekly_nino": 0.41,
+        "oni_observed": 0.4,
+        "weekly_nino": 0.4,
         "ensemble_plume": 0.0,
         "historical_analogs": 0.0,
         "market_baseline": 0.0
       },
       "observation_age_h": {
-        "oni_observed": 1214.6,
-        "weekly_nino": 230.6,
-        "ensemble_plume": 3758.6,
+        "oni_observed": 1224.9,
+        "weekly_nino": 240.9,
+        "ensemble_plume": 3768.9,
         "historical_analogs": null,
-        "market_baseline": 3158.6
+        "market_baseline": 3168.9
       },
       "dataset_provenance": {
         "oni_observed": "live",
@@ -94,8 +100,8 @@
       "notes": [
         "iri_plume: iri_plume: no machine-readable plume available (iri_plume: https://iri.columbia.edu/~forecast/ensofcst/Data/figure4_data.csv unreachable (404 Client Error: Not Found for url: https://iri.columbia.edu/~forecast/ensofcst/Data/figure4_data.csv)). The dashboard falls back to the stored ensemble summary rather than digitising the published figure.",
         "nmme: dormant (credentials absent; missing NMME_THREDDS_USER, NMME_THREDDS_PASS)",
-        "copernicus_c3s: copernicus_c3s: every request combination was rejected for seasonal-monthly-single-levels.\n  system=51 data_format=netcdf lead=1-6 init=2026-12 -> HTTPError: 400 Client Error: Bad Request for url: https://cds.climate.copernicus.eu/api/retrieve/v1/jobs/434af16b-cdd7-4b22-89ac-bbc8f9d11028/results\nThe job has failed\nThe job failed with: MarsRuntimeError\nMARS has returned an error, please check your selection.\nRequest submitted to the MARS server:\n[{'area': ['5.0', '-170.0', '-5.0', '-120.0'], 'class': ['c3'], 'database': 'ecmwf', 'date': ['2026-12-01'], 'expect': ['any'], 'expver': ['1'], 'fcmonth': ['1', '2', '3', '4', '5', '6'], 'levtype': ['sfc'], 'method': ['1'], 'number': ['all'], 'origin': ['ecmf'], 'param': ['34', '172228', '167'], 'stream': ['msmm'], 'system': ['51'], 'time': ['all'], 'type': ['fcmean']}]\nFull error message:\nmars - ERROR  - 20261204.141047 - Mars server task finished in error\nmars - ERROR  - 20261204.141047 - AccessError: Restricted access to current C3S seasonal forecast ECMWF contribution. Please check that your date selection is valid. For more information, visit https://climate.copernicus.eu/seasonal-forecasts [marser-ecmwf]\nmars - ERROR  - 20261204.141047 - Error code is -2\nmars - ERROR  - 20261204.141047 - Request failed\nmars - ERROR  - 20261204.141047 - Some errors reported (last error -2)\n\n  system=51 format=netcdf lead=1-6 init=2026-12 -> TimeoutError: CDS did not deliver within 420s (job continues server-side and should be cached for the next run)\n  system=5 data_format=netcdf lead=1-6 init=2026-12 -> TimeoutError: CDS did not deliver within 420s (job continues server-side and should be cached for the next run)\n  system=5 format=netcdf lead=1-6 init=2026-12 -> TimeoutError: CDS did not deliver within 420s (job continues server-side and should be cached for the next run)\n  A 400 'invalid combination' means auth and licence are fine and the parameters are not; a 403 means the dataset licence still needs accepting once in the CDS web interface.",
-        "ecmwf_seas5: ecmwf_seas5: every request combination was rejected for seasonal-monthly-single-levels.\n  system=51 data_format=netcdf lead=1-6 init=2026-12 -> HTTPError: 400 Client Error: Bad Request for url: https://cds.climate.copernicus.eu/api/retrieve/v1/jobs/a3a93005-bba6-4ec4-920f-3ee46bc0c7fa/results\nThe job has been rejected\nMaximum number queued requests for this dataset has been reached. Please configure your scripts to request data sequentially\n  system=51 format=netcdf lead=1-6 init=2026-12 -> HTTPError: 400 Client Error: Bad Request for url: https://cds.climate.copernicus.eu/api/retrieve/v1/jobs/0d10e410-b81c-424c-ba8d-8838b17226d7/results\nThe job has been rejected\nMaximum number queued requests for this dataset has been reached. Please configure your scripts to request data sequentially\n  system=5 data_format=netcdf lead=1-6 init=2026-12 -> HTTPError: 400 Client Error: Bad Request for url: https://cds.climate.copernicus.eu/api/retrieve/v1/jobs/09fb7d7e-2a5c-4a0b-8f7b-583a7a7facdc/results\nThe job has been rejected\nMaximum number queued requests for this dataset has been reached. Please configure your scripts to request data sequentially\n  system=5 format=netcdf lead=1-6 init=2026-12 -> HTTPError: 400 Client Error: Bad Request for url: https://cds.climate.copernicus.eu/api/retrieve/v1/jobs/87813c90-f631-4d83-8dd2-340b76808a9b/results\nThe job has been rejected\nMaximum number queued requests for this dataset has been reached. Please configure your scripts to request data sequentially\n  A 400 'invalid combination' means auth and licence are fine and the parameters are not; a 403 means the dataset licence still needs accepting once in the CDS web interface.",
+        "copernicus_c3s: copernicus_c3s: every request combination was rejected for seasonal-monthly-single-levels.\n  system=51 data_format=netcdf lead=1-6 init=2026-12 -> HTTPError: 400 Client Error: Bad Request for url: https://cds.climate.copernicus.eu/api/retrieve/v1/jobs/244ef6df-0a9c-422f-bdfe-a1d9bf6283d5/results\nThe job has failed\nMARS has returned an error, please check your selection.\nRequest submitted to the MARS server:\n[{'area': ['5.0', '-170.0', '-5.0', '-120.0'], 'class': ['c3'], 'database': 'ecmwf', 'date': ['2026-12-01'], 'expect': ['any'], 'expver': ['1'], 'fcmonth': ['1', '2', '3', '4', '5', '6'], 'levtype': ['sfc'], 'method': ['1'], 'number': ['all'], 'origin': ['ecmf'], 'param': ['34', '172228', '167'], 'stream': ['msmm'], 'system': ['51'], 'time': ['all'], 'type': ['fcmean']}]\nFull error message:\nmars - ERROR  - 20261205.002754 - Mars server task finished in error\nmars - ERROR  - 20261205.002754 - AccessError: Restricted access to current C3S seasonal forecast ECMWF contribution. Please check that your date selection is valid. For more information, visit https://climate.copernicus.eu/seasonal-forecasts [marser-ecmwf]\nmars - ERROR  - 20261205.002754 - Error code is -2\nmars - ERROR  - 20261205.002754 - Request failed\nmars - ERROR  - 20261205.002754 - Some errors reported (last error -2)\n\nThe job failed with: MarsRuntimeError\n  system=51 format=netcdf lead=1-6 init=2026-12 -> TimeoutError: CDS did not deliver within 420s (job continues server-side and should be cached for the next run)\n  system=5 data_format=netcdf lead=1-6 init=2026-12 -> TimeoutError: CDS did not deliver within 420s (job continues server-side and should be cached for the next run)\n  system=5 format=netcdf lead=1-6 init=2026-12 -> TimeoutError: CDS did not deliver within 420s (job continues server-side and should be cached for the next run)\n  A 400 'invalid combination' means auth and licence are fine and the parameters are not; a 403 means the dataset licence still needs accepting once in the CDS web interface.",
+        "ecmwf_seas5: ecmwf_seas5: every request combination was rejected for seasonal-monthly-single-levels.\n  system=51 data_format=netcdf lead=1-6 init=2026-12 -> HTTPError: 400 Client Error: Bad Request for url: https://cds.climate.copernicus.eu/api/retrieve/v1/jobs/f40532a4-b2c2-4809-8975-762f2997cd4d/results\nThe job has been rejected\nMaximum number queued requests for this dataset has been reached. Please configure your scripts to request data sequentially\n  system=51 format=netcdf lead=1-6 init=2026-12 -> HTTPError: 400 Client Error: Bad Request for url: https://cds.climate.copernicus.eu/api/retrieve/v1/jobs/ff9d64e6-a6a7-433b-81f1-8b9b2544e500/results\nThe job has been rejected\nMaximum number queued requests for this dataset has been reached. Please configure your scripts to request data sequentially\n  system=5 data_format=netcdf lead=1-6 init=2026-12 -> HTTPError: 400 Client Error: Bad Request for url: https://cds.climate.copernicus.eu/api/retrieve/v1/jobs/1afdb73e-9e5b-4239-ab5e-f47273024307/results\nThe job has been rejected\nMaximum number queued requests for this dataset has been reached. Please configure your scripts to request data sequentially\n  system=5 format=netcdf lead=1-6 init=2026-12 -> HTTPError: 400 Client Error: Bad Request for url: https://cds.climate.copernicus.eu/api/retrieve/v1/jobs/e40c3f20-c1e0-4fdb-9e4b-6087b58d887f/results\nThe job has been rejected\nMaximum number queued requests for this dataset has been reached. Please configure your scripts to request data sequentially\n  A 400 'invalid combination' means auth and licence are fine and the parameters are not; a 403 means the dataset licence still needs accepting once in the CDS web interface.",
         "jamstec_sintex: dormant (credentials absent; missing JAMSTEC_TOKEN)",
         "bom_access_s: dormant (credentials absent; missing BOM_API_KEY)",
         "era5: unexpected error ValueError(\"did not find a match in any of xarray's currently installed IO backends ['netcdf4']. Consider explicitly selecting one of the installed engines via the ``engine`` parameter, or installing additional IO dependencies, see:\\nhttps://docs.xarray.dev/en/stable/getting-started-guide/installing.html\\nhttps://docs.xarray.dev/en/stable/user-guide/io.html\")",
@@ -133,7 +139,7 @@
     }
   },
   "state": {
-    "as_of": "2026-12-04",
+    "as_of": "2026-12-05",
     "current_oni": 2.73,
     "current_oni_season": "SON 2026",
     "current_weekly_nino34": 3.4,
@@ -143,7 +149,7 @@
     "peak_p10": 2.8,
     "peak_p90": 4.4,
     "peak_centre": "2026-12-15",
-    "days_to_peak": 11,
+    "days_to_peak": 10,
     "prob_super": 0.960976619562441,
     "prob_exceed_record": 0.91,
     "n_models": 14,
@@ -8536,8 +8542,8 @@
   "notes": [
     "iri_plume: iri_plume: no machine-readable plume available (iri_plume: https://iri.columbia.edu/~forecast/ensofcst/Data/figure4_data.csv unreachable (404 Client Error: Not Found for url: https://iri.columbia.edu/~forecast/ensofcst/Data/figure4_data.csv)). The dashboard falls back to the stored ensemble summary rather than digitising the published figure.",
     "nmme: dormant (credentials absent; missing NMME_THREDDS_USER, NMME_THREDDS_PASS)",
-    "copernicus_c3s: copernicus_c3s: every request combination was rejected for seasonal-monthly-single-levels.\n  system=51 data_format=netcdf lead=1-6 init=2026-12 -> HTTPError: 400 Client Error: Bad Request for url: https://cds.climate.copernicus.eu/api/retrieve/v1/jobs/434af16b-cdd7-4b22-89ac-bbc8f9d11028/results\nThe job has failed\nThe job failed with: MarsRuntimeError\nMARS has returned an error, please check your selection.\nRequest submitted to the MARS server:\n[{'area': ['5.0', '-170.0', '-5.0', '-120.0'], 'class': ['c3'], 'database': 'ecmwf', 'date': ['2026-12-01'], 'expect': ['any'], 'expver': ['1'], 'fcmonth': ['1', '2', '3', '4', '5', '6'], 'levtype': ['sfc'], 'method': ['1'], 'number': ['all'], 'origin': ['ecmf'], 'param': ['34', '172228', '167'], 'stream': ['msmm'], 'system': ['51'], 'time': ['all'], 'type': ['fcmean']}]\nFull error message:\nmars - ERROR  - 20261204.141047 - Mars server task finished in error\nmars - ERROR  - 20261204.141047 - AccessError: Restricted access to current C3S seasonal forecast ECMWF contribution. Please check that your date selection is valid. For more information, visit https://climate.copernicus.eu/seasonal-forecasts [marser-ecmwf]\nmars - ERROR  - 20261204.141047 - Error code is -2\nmars - ERROR  - 20261204.141047 - Request failed\nmars - ERROR  - 20261204.141047 - Some errors reported (last error -2)\n\n  system=51 format=netcdf lead=1-6 init=2026-12 -> TimeoutError: CDS did not deliver within 420s (job continues server-side and should be cached for the next run)\n  system=5 data_format=netcdf lead=1-6 init=2026-12 -> TimeoutError: CDS did not deliver within 420s (job continues server-side and should be cached for the next run)\n  system=5 format=netcdf lead=1-6 init=2026-12 -> TimeoutError: CDS did not deliver within 420s (job continues server-side and should be cached for the next run)\n  A 400 'invalid combination' means auth and licence are fine and the parameters are not; a 403 means the dataset licence still needs accepting once in the CDS web interface.",
-    "ecmwf_seas5: ecmwf_seas5: every request combination was rejected for seasonal-monthly-single-levels.\n  system=51 data_format=netcdf lead=1-6 init=2026-12 -> HTTPError: 400 Client Error: Bad Request for url: https://cds.climate.copernicus.eu/api/retrieve/v1/jobs/a3a93005-bba6-4ec4-920f-3ee46bc0c7fa/results\nThe job has been rejected\nMaximum number queued requests for this dataset has been reached. Please configure your scripts to request data sequentially\n  system=51 format=netcdf lead=1-6 init=2026-12 -> HTTPError: 400 Client Error: Bad Request for url: https://cds.climate.copernicus.eu/api/retrieve/v1/jobs/0d10e410-b81c-424c-ba8d-8838b17226d7/results\nThe job has been rejected\nMaximum number queued requests for this dataset has been reached. Please configure your scripts to request data sequentially\n  system=5 data_format=netcdf lead=1-6 init=2026-12 -> HTTPError: 400 Client Error: Bad Request for url: https://cds.climate.copernicus.eu/api/retrieve/v1/jobs/09fb7d7e-2a5c-4a0b-8f7b-583a7a7facdc/results\nThe job has been rejected\nMaximum number queued requests for this dataset has been reached. Please configure your scripts to request data sequentially\n  system=5 format=netcdf lead=1-6 init=2026-12 -> HTTPError: 400 Client Error: Bad Request for url: https://cds.climate.copernicus.eu/api/retrieve/v1/jobs/87813c90-f631-4d83-8dd2-340b76808a9b/results\nThe job has been rejected\nMaximum number queued requests for this dataset has been reached. Please configure your scripts to request data sequentially\n  A 400 'invalid combination' means auth and licence are fine and the parameters are not; a 403 means the dataset licence still needs accepting once in the CDS web interface.",
+    "copernicus_c3s: copernicus_c3s: every request combination was rejected for seasonal-monthly-single-levels.\n  system=51 data_format=netcdf lead=1-6 init=2026-12 -> HTTPError: 400 Client Error: Bad Request for url: https://cds.climate.copernicus.eu/api/retrieve/v1/jobs/244ef6df-0a9c-422f-bdfe-a1d9bf6283d5/results\nThe job has failed\nMARS has returned an error, please check your selection.\nRequest submitted to the MARS server:\n[{'area': ['5.0', '-170.0', '-5.0', '-120.0'], 'class': ['c3'], 'database': 'ecmwf', 'date': ['2026-12-01'], 'expect': ['any'], 'expver': ['1'], 'fcmonth': ['1', '2', '3', '4', '5', '6'], 'levtype': ['sfc'], 'method': ['1'], 'number': ['all'], 'origin': ['ecmf'], 'param': ['34', '172228', '167'], 'stream': ['msmm'], 'system': ['51'], 'time': ['all'], 'type': ['fcmean']}]\nFull error message:\nmars - ERROR  - 20261205.002754 - Mars server task finished in error\nmars - ERROR  - 20261205.002754 - AccessError: Restricted access to current C3S seasonal forecast ECMWF contribution. Please check that your date selection is valid. For more information, visit https://climate.copernicus.eu/seasonal-forecasts [marser-ecmwf]\nmars - ERROR  - 20261205.002754 - Error code is -2\nmars - ERROR  - 20261205.002754 - Request failed\nmars - ERROR  - 20261205.002754 - Some errors reported (last error -2)\n\nThe job failed with: MarsRuntimeError\n  system=51 format=netcdf lead=1-6 init=2026-12 -> TimeoutError: CDS did not deliver within 420s (job continues server-side and should be cached for the next run)\n  system=5 data_format=netcdf lead=1-6 init=2026-12 -> TimeoutError: CDS did not deliver within 420s (job continues server-side and should be cached for the next run)\n  system=5 format=netcdf lead=1-6 init=2026-12 -> TimeoutError: CDS did not deliver within 420s (job continues server-side and should be cached for the next run)\n  A 400 'invalid combination' means auth and licence are fine and the parameters are not; a 403 means the dataset licence still needs accepting once in the CDS web interface.",
+    "ecmwf_seas5: ecmwf_seas5: every request combination was rejected for seasonal-monthly-single-levels.\n  system=51 data_format=netcdf lead=1-6 init=2026-12 -> HTTPError: 400 Client Error: Bad Request for url: https://cds.climate.copernicus.eu/api/retrieve/v1/jobs/f40532a4-b2c2-4809-8975-762f2997cd4d/results\nThe job has been rejected\nMaximum number queued requests for this dataset has been reached. Please configure your scripts to request data sequentially\n  system=51 format=netcdf lead=1-6 init=2026-12 -> HTTPError: 400 Client Error: Bad Request for url: https://cds.climate.copernicus.eu/api/retrieve/v1/jobs/ff9d64e6-a6a7-433b-81f1-8b9b2544e500/results\nThe job has been rejected\nMaximum number queued requests for this dataset has been reached. Please configure your scripts to request data sequentially\n  system=5 data_format=netcdf lead=1-6 init=2026-12 -> HTTPError: 400 Client Error: Bad Request for url: https://cds.climate.copernicus.eu/api/retrieve/v1/jobs/1afdb73e-9e5b-4239-ab5e-f47273024307/results\nThe job has been rejected\nMaximum number queued requests for this dataset has been reached. Please configure your scripts to request data sequentially\n  system=5 format=netcdf lead=1-6 init=2026-12 -> HTTPError: 400 Client Error: Bad Request for url: https://cds.climate.copernicus.eu/api/retrieve/v1/jobs/e40c3f20-c1e0-4fdb-9e4b-6087b58d887f/results\nThe job has been rejected\nMaximum number queued requests for this dataset has been reached. Please configure your scripts to request data sequentially\n  A 400 'invalid combination' means auth and licence are fine and the parameters are not; a 403 means the dataset licence still needs accepting once in the CDS web interface.",
     "jamstec_sintex: dormant (credentials absent; missing JAMSTEC_TOKEN)",
     "bom_access_s: dormant (credentials absent; missing BOM_API_KEY)",
     "era5: unexpected error ValueError(\"did not find a match in any of xarray's currently installed IO backends ['netcdf4']. Consider explicitly selecting one of the installed engines via the ``engine`` parameter, or installing additional IO dependencies, see:\\nhttps://docs.xarray.dev/en/stable/getting-started-guide/installing.html\\nhttps://docs.xarray.dev/en/stable/user-guide/io.html\")",
@@ -8568,6 +8574,12 @@
       "code": "extrapolation_regime",
       "title": "Extrapolation regime (3.60 degC)",
       "detail": "The forecast median exceeds 2.8 degC, above which teleconnection composites have no observational grounding -- no event this large has been recorded. Every impact layer already carries a 35% confidence penalty. This is a property of the event, not a fault: it will not clear."
+    },
+    {
+      "severity": "configuration",
+      "code": "observation_ageing",
+      "title": "Observation ageing: weekly_nino",
+      "detail": "Newest measurement is 10 days old (10-day soft limit). Normal for a product with a long publication lag; worth checking otherwise."
     },
     {
       "severity": "configuration",
