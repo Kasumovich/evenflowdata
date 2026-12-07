@@ -1,26 +1,26 @@
 {
   "meta": {
-    "run_id": "20261206T234804Z-dab9ae66",
-    "generated_utc": "2026-12-06T23:49:35.463019+00:00",
-    "as_of": "2026-12-06",
+    "run_id": "20261207T180213Z-f088a87c",
+    "generated_utc": "2026-12-07T18:03:19.415744+00:00",
+    "as_of": "2026-12-07",
     "schema_version": 3,
     "sources_live": 7,
     "sources_seeded": 3,
     "sources_dormant": 10,
     "sources_failed": 3,
     "data_latency_h": {
-      "oni_observed": 0.03,
+      "oni_observed": 0.02,
       "weekly_nino": 0.02,
       "ensemble_plume": 0.0,
       "historical_analogs": 0.0,
       "market_baseline": 0.0
     },
     "observation_age_h": {
-      "oni_observed": 1271.8,
-      "weekly_nino": 287.8,
-      "ensemble_plume": 3815.8,
+      "oni_observed": 1290.1,
+      "weekly_nino": 306.1,
+      "ensemble_plume": 3834.1,
       "historical_analogs": null,
-      "market_baseline": 3215.8
+      "market_baseline": 3234.1
     },
     "dataset_provenance": {
       "oni_observed": "live",
@@ -35,9 +35,9 @@
       "configuration": 2
     },
     "metrics": {
-      "run_id": "20261206T234804Z-dab9ae66",
-      "started_utc": "2026-12-06T23:48:04.801843+00:00",
-      "finished_utc": "2026-12-06T23:49:35.486904+00:00",
+      "run_id": "20261207T180213Z-f088a87c",
+      "started_utc": "2026-12-07T18:02:13.044493+00:00",
+      "finished_utc": "2026-12-07T18:03:19.442973+00:00",
       "sources_attempted": 20,
       "sources_live": 7,
       "sources_seeded": 3,
@@ -49,13 +49,13 @@
           "severity": "incident",
           "code": "observation_critically_stale",
           "title": "Observation critically stale: ensemble_plume",
-          "detail": "The newest measurement is 159 days old, past the 75-day limit. The feed may be reachable and still not publishing."
+          "detail": "The newest measurement is 160 days old, past the 75-day limit. The feed may be reachable and still not publishing."
         },
         {
           "severity": "incident",
           "code": "observation_critically_stale",
           "title": "Observation critically stale: market_baseline",
-          "detail": "The newest measurement is 134 days old, past the 14-day limit. The feed may be reachable and still not publishing."
+          "detail": "The newest measurement is 135 days old, past the 14-day limit. The feed may be reachable and still not publishing."
         },
         {
           "severity": "standing",
@@ -67,7 +67,7 @@
           "severity": "configuration",
           "code": "observation_ageing",
           "title": "Observation ageing: weekly_nino",
-          "detail": "Newest measurement is 12 days old (10-day soft limit). Normal for a product with a long publication lag; worth checking otherwise."
+          "detail": "Newest measurement is 13 days old (10-day soft limit). Normal for a product with a long publication lag; worth checking otherwise."
         },
         {
           "severity": "configuration",
@@ -77,18 +77,18 @@
         }
       ],
       "data_latency_h": {
-        "oni_observed": 0.03,
+        "oni_observed": 0.02,
         "weekly_nino": 0.02,
         "ensemble_plume": 0.0,
         "historical_analogs": 0.0,
         "market_baseline": 0.0
       },
       "observation_age_h": {
-        "oni_observed": 1271.8,
-        "weekly_nino": 287.8,
-        "ensemble_plume": 3815.8,
+        "oni_observed": 1290.1,
+        "weekly_nino": 306.1,
+        "ensemble_plume": 3834.1,
         "historical_analogs": null,
-        "market_baseline": 3215.8
+        "market_baseline": 3234.1
       },
       "dataset_provenance": {
         "oni_observed": "live",
@@ -135,7 +135,7 @@
     }
   },
   "state": {
-    "as_of": "2026-12-06",
+    "as_of": "2026-12-07",
     "current_oni": 2.73,
     "current_oni_season": "SON 2026",
     "current_weekly_nino34": 3.4,
@@ -145,7 +145,7 @@
     "peak_p10": 2.8,
     "peak_p90": 4.4,
     "peak_centre": "2026-12-15",
-    "days_to_peak": 9,
+    "days_to_peak": 8,
     "prob_super": 0.960976619562441,
     "prob_exceed_record": 0.91,
     "n_models": 14,
@@ -8555,13 +8555,13 @@
       "severity": "incident",
       "code": "observation_critically_stale",
       "title": "Observation critically stale: ensemble_plume",
-      "detail": "The newest measurement is 159 days old, past the 75-day limit. The feed may be reachable and still not publishing."
+      "detail": "The newest measurement is 160 days old, past the 75-day limit. The feed may be reachable and still not publishing."
     },
     {
       "severity": "incident",
       "code": "observation_critically_stale",
       "title": "Observation critically stale: market_baseline",
-      "detail": "The newest measurement is 134 days old, past the 14-day limit. The feed may be reachable and still not publishing."
+      "detail": "The newest measurement is 135 days old, past the 14-day limit. The feed may be reachable and still not publishing."
     },
     {
       "severity": "standing",
@@ -8573,7 +8573,7 @@
       "severity": "configuration",
       "code": "observation_ageing",
       "title": "Observation ageing: weekly_nino",
-      "detail": "Newest measurement is 12 days old (10-day soft limit). Normal for a product with a long publication lag; worth checking otherwise."
+      "detail": "Newest measurement is 13 days old (10-day soft limit). Normal for a product with a long publication lag; worth checking otherwise."
     },
     {
       "severity": "configuration",
