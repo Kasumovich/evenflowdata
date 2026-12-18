@@ -1,8 +1,8 @@
 {
   "meta": {
-    "run_id": "20261217T214025Z-63aa1563",
-    "generated_utc": "2026-12-17T21:41:27.590131+00:00",
-    "as_of": "2026-12-17",
+    "run_id": "20261218T115046Z-ec55ae8d",
+    "generated_utc": "2026-12-18T11:51:51.998057+00:00",
+    "as_of": "2026-12-18",
     "schema_version": 3,
     "sources_live": 7,
     "sources_seeded": 3,
@@ -16,11 +16,11 @@
       "market_baseline": 0.0
     },
     "observation_age_h": {
-      "oni_observed": 1533.7,
-      "weekly_nino": 213.7,
-      "ensemble_plume": 4077.7,
+      "oni_observed": 1547.9,
+      "weekly_nino": 227.9,
+      "ensemble_plume": 4091.9,
       "historical_analogs": null,
-      "market_baseline": 3477.7
+      "market_baseline": 3491.9
     },
     "dataset_provenance": {
       "oni_observed": "live",
@@ -35,9 +35,9 @@
       "configuration": 1
     },
     "metrics": {
-      "run_id": "20261217T214025Z-63aa1563",
-      "started_utc": "2026-12-17T21:40:25.611198+00:00",
-      "finished_utc": "2026-12-17T21:41:27.601091+00:00",
+      "run_id": "20261218T115046Z-ec55ae8d",
+      "started_utc": "2026-12-18T11:50:46.500473+00:00",
+      "finished_utc": "2026-12-18T11:51:52.024687+00:00",
       "sources_attempted": 20,
       "sources_live": 7,
       "sources_seeded": 3,
@@ -78,11 +78,11 @@
         "market_baseline": 0.0
       },
       "observation_age_h": {
-        "oni_observed": 1533.7,
-        "weekly_nino": 213.7,
-        "ensemble_plume": 4077.7,
+        "oni_observed": 1547.9,
+        "weekly_nino": 227.9,
+        "ensemble_plume": 4091.9,
         "historical_analogs": null,
-        "market_baseline": 3477.7
+        "market_baseline": 3491.9
       },
       "dataset_provenance": {
         "oni_observed": "live",
@@ -129,7 +129,7 @@
     }
   },
   "state": {
-    "as_of": "2026-12-17",
+    "as_of": "2026-12-18",
     "current_oni": 2.73,
     "current_oni_season": "SON 2026",
     "current_weekly_nino34": 3.6,
@@ -139,7 +139,7 @@
     "peak_p10": 2.8,
     "peak_p90": 4.4,
     "peak_centre": "2026-12-15",
-    "days_to_peak": -2,
+    "days_to_peak": -3,
     "prob_super": 0.960976619562441,
     "prob_exceed_record": 0.91,
     "n_models": 14,
