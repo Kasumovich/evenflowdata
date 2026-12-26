@@ -1,8 +1,8 @@
 {
   "meta": {
-    "run_id": "20261225T222134Z-1b7692bf",
-    "generated_utc": "2026-12-25T22:22:39.189316+00:00",
-    "as_of": "2026-12-25",
+    "run_id": "20261226T121331Z-c161b614",
+    "generated_utc": "2026-12-26T12:14:39.560326+00:00",
+    "as_of": "2026-12-26",
     "schema_version": 3,
     "sources_live": 7,
     "sources_seeded": 3,
@@ -16,11 +16,11 @@
       "market_baseline": 0.0
     },
     "observation_age_h": {
-      "oni_observed": 1726.4,
-      "weekly_nino": 406.4,
-      "ensemble_plume": 4270.4,
+      "oni_observed": 1740.2,
+      "weekly_nino": 420.2,
+      "ensemble_plume": 4284.2,
       "historical_analogs": null,
-      "market_baseline": 3670.4
+      "market_baseline": 3684.2
     },
     "dataset_provenance": {
       "oni_observed": "live",
@@ -35,9 +35,9 @@
       "configuration": 2
     },
     "metrics": {
-      "run_id": "20261225T222134Z-1b7692bf",
-      "started_utc": "2026-12-25T22:21:34.844247+00:00",
-      "finished_utc": "2026-12-25T22:22:39.205262+00:00",
+      "run_id": "20261226T121331Z-c161b614",
+      "started_utc": "2026-12-26T12:13:31.229496+00:00",
+      "finished_utc": "2026-12-26T12:14:39.576817+00:00",
       "sources_attempted": 20,
       "sources_live": 7,
       "sources_seeded": 3,
@@ -49,13 +49,13 @@
           "severity": "incident",
           "code": "observation_critically_stale",
           "title": "Observation critically stale: ensemble_plume",
-          "detail": "The newest measurement is 178 days old, past the 75-day limit. The feed may be reachable and still not publishing."
+          "detail": "The newest measurement is 179 days old, past the 75-day limit. The feed may be reachable and still not publishing."
         },
         {
           "severity": "incident",
           "code": "observation_critically_stale",
           "title": "Observation critically stale: market_baseline",
-          "detail": "The newest measurement is 153 days old, past the 14-day limit. The feed may be reachable and still not publishing."
+          "detail": "The newest measurement is 154 days old, past the 14-day limit. The feed may be reachable and still not publishing."
         },
         {
           "severity": "standing",
@@ -67,7 +67,7 @@
           "severity": "configuration",
           "code": "observation_ageing",
           "title": "Observation ageing: weekly_nino",
-          "detail": "Newest measurement is 17 days old (10-day soft limit). Normal for a product with a long publication lag; worth checking otherwise."
+          "detail": "Newest measurement is 18 days old (10-day soft limit). Normal for a product with a long publication lag; worth checking otherwise."
         },
         {
           "severity": "configuration",
@@ -84,11 +84,11 @@
         "market_baseline": 0.0
       },
       "observation_age_h": {
-        "oni_observed": 1726.4,
-        "weekly_nino": 406.4,
-        "ensemble_plume": 4270.4,
+        "oni_observed": 1740.2,
+        "weekly_nino": 420.2,
+        "ensemble_plume": 4284.2,
         "historical_analogs": null,
-        "market_baseline": 3670.4
+        "market_baseline": 3684.2
       },
       "dataset_provenance": {
         "oni_observed": "live",
@@ -98,7 +98,7 @@
         "market_baseline": "seed:mixed"
       },
       "notes": [
-        "iri_plume: iri_plume: no machine-readable plume available (iri_plume: https://iri.columbia.edu/~forecast/ensofcst/Data/figure4_data.csv unreachable (404 Client Error: Not Found for url: https://iri.columbia.edu/~forecast/ensofcst/Data/figure4_data.csv)). The dashboard falls back to the stored ensemble summary rather than digitising the published figure.",
+        "iri_plume: iri_plume: no machine-readable plume available (iri_plume: https://iri.columbia.edu/~forecast/ensofcst/Data/figure4_data.csv unreachable (HTTPSConnectionPool(host='iri.columbia.edu', port=443): Max retries exceeded with url: /~forecast/ensofcst/Data/figure4_data.csv (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)'))))). The dashboard falls back to the stored ensemble summary rather than digitising the published figure.",
         "nmme: dormant (credentials absent; missing NMME_THREDDS_USER, NMME_THREDDS_PASS)",
         "jamstec_sintex: dormant (credentials absent; missing JAMSTEC_TOKEN)",
         "bom_access_s: dormant (credentials absent; missing BOM_API_KEY)",
@@ -135,7 +135,7 @@
     }
   },
   "state": {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-26",
     "current_oni": 2.73,
     "current_oni_season": "SON 2026",
     "current_weekly_nino34": 3.6,
@@ -145,7 +145,7 @@
     "peak_p10": 2.8,
     "peak_p90": 4.4,
     "peak_centre": "2026-12-15",
-    "days_to_peak": -10,
+    "days_to_peak": -11,
     "prob_super": 0.960976619562441,
     "prob_exceed_record": 0.91,
     "n_models": 14,
@@ -8536,7 +8536,7 @@
   },
   "qc_flags": [],
   "notes": [
-    "iri_plume: iri_plume: no machine-readable plume available (iri_plume: https://iri.columbia.edu/~forecast/ensofcst/Data/figure4_data.csv unreachable (404 Client Error: Not Found for url: https://iri.columbia.edu/~forecast/ensofcst/Data/figure4_data.csv)). The dashboard falls back to the stored ensemble summary rather than digitising the published figure.",
+    "iri_plume: iri_plume: no machine-readable plume available (iri_plume: https://iri.columbia.edu/~forecast/ensofcst/Data/figure4_data.csv unreachable (HTTPSConnectionPool(host='iri.columbia.edu', port=443): Max retries exceeded with url: /~forecast/ensofcst/Data/figure4_data.csv (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)'))))). The dashboard falls back to the stored ensemble summary rather than digitising the published figure.",
     "nmme: dormant (credentials absent; missing NMME_THREDDS_USER, NMME_THREDDS_PASS)",
     "jamstec_sintex: dormant (credentials absent; missing JAMSTEC_TOKEN)",
     "bom_access_s: dormant (credentials absent; missing BOM_API_KEY)",
@@ -8555,13 +8555,13 @@
       "severity": "incident",
       "code": "observation_critically_stale",
       "title": "Observation critically stale: ensemble_plume",
-      "detail": "The newest measurement is 178 days old, past the 75-day limit. The feed may be reachable and still not publishing."
+      "detail": "The newest measurement is 179 days old, past the 75-day limit. The feed may be reachable and still not publishing."
     },
     {
       "severity": "incident",
       "code": "observation_critically_stale",
       "title": "Observation critically stale: market_baseline",
-      "detail": "The newest measurement is 153 days old, past the 14-day limit. The feed may be reachable and still not publishing."
+      "detail": "The newest measurement is 154 days old, past the 14-day limit. The feed may be reachable and still not publishing."
     },
     {
       "severity": "standing",
@@ -8573,7 +8573,7 @@
       "severity": "configuration",
       "code": "observation_ageing",
       "title": "Observation ageing: weekly_nino",
-      "detail": "Newest measurement is 17 days old (10-day soft limit). Normal for a product with a long publication lag; worth checking otherwise."
+      "detail": "Newest measurement is 18 days old (10-day soft limit). Normal for a product with a long publication lag; worth checking otherwise."
     },
     {
       "severity": "configuration",
