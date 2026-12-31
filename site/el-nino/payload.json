@@ -1,7 +1,7 @@
 {
   "meta": {
-    "run_id": "20261231T134456Z-6252e09a",
-    "generated_utc": "2026-12-31T13:45:59.412988+00:00",
+    "run_id": "20261231T230025Z-01ff7d5c",
+    "generated_utc": "2026-12-31T23:01:26.859794+00:00",
     "as_of": "2026-12-31",
     "schema_version": 3,
     "sources_live": 7,
@@ -16,11 +16,11 @@
       "market_baseline": 0.0
     },
     "observation_age_h": {
-      "oni_observed": 1861.8,
-      "weekly_nino": 205.8,
-      "ensemble_plume": 4405.8,
+      "oni_observed": 1871.0,
+      "weekly_nino": 215.0,
+      "ensemble_plume": 4415.0,
       "historical_analogs": null,
-      "market_baseline": 3805.8
+      "market_baseline": 3815.0
     },
     "dataset_provenance": {
       "oni_observed": "live",
@@ -35,9 +35,9 @@
       "configuration": 1
     },
     "metrics": {
-      "run_id": "20261231T134456Z-6252e09a",
-      "started_utc": "2026-12-31T13:44:56.460447+00:00",
-      "finished_utc": "2026-12-31T13:45:59.428851+00:00",
+      "run_id": "20261231T230025Z-01ff7d5c",
+      "started_utc": "2026-12-31T23:00:25.285680+00:00",
+      "finished_utc": "2026-12-31T23:01:26.875716+00:00",
       "sources_attempted": 20,
       "sources_live": 7,
       "sources_seeded": 3,
@@ -78,11 +78,11 @@
         "market_baseline": 0.0
       },
       "observation_age_h": {
-        "oni_observed": 1861.8,
-        "weekly_nino": 205.8,
-        "ensemble_plume": 4405.8,
+        "oni_observed": 1871.0,
+        "weekly_nino": 215.0,
+        "ensemble_plume": 4415.0,
         "historical_analogs": null,
-        "market_baseline": 3805.8
+        "market_baseline": 3815.0
       },
       "dataset_provenance": {
         "oni_observed": "live",
