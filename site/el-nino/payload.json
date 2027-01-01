@@ -1,26 +1,26 @@
 {
   "meta": {
-    "run_id": "20261231T230025Z-01ff7d5c",
-    "generated_utc": "2026-12-31T23:01:26.859794+00:00",
-    "as_of": "2026-12-31",
+    "run_id": "20270101T141820Z-1b56ae83",
+    "generated_utc": "2027-01-01T14:37:00.329389+00:00",
+    "as_of": "2027-01-01",
     "schema_version": 3,
-    "sources_live": 7,
+    "sources_live": 5,
     "sources_seeded": 3,
     "sources_dormant": 10,
-    "sources_failed": 3,
+    "sources_failed": 5,
     "data_latency_h": {
-      "oni_observed": 0.02,
-      "weekly_nino": 0.02,
+      "oni_observed": 0.31,
+      "weekly_nino": 0.31,
       "ensemble_plume": 0.0,
       "historical_analogs": 0.0,
       "market_baseline": 0.0
     },
     "observation_age_h": {
-      "oni_observed": 1871.0,
-      "weekly_nino": 215.0,
-      "ensemble_plume": 4415.0,
+      "oni_observed": 1886.6,
+      "weekly_nino": 230.6,
+      "ensemble_plume": 4430.6,
       "historical_analogs": null,
-      "market_baseline": 3815.0
+      "market_baseline": 3830.6
     },
     "dataset_provenance": {
       "oni_observed": "live",
@@ -35,27 +35,27 @@
       "configuration": 1
     },
     "metrics": {
-      "run_id": "20261231T230025Z-01ff7d5c",
-      "started_utc": "2026-12-31T23:00:25.285680+00:00",
-      "finished_utc": "2026-12-31T23:01:26.875716+00:00",
+      "run_id": "20270101T141820Z-1b56ae83",
+      "started_utc": "2027-01-01T14:18:20.696723+00:00",
+      "finished_utc": "2027-01-01T14:37:00.344740+00:00",
       "sources_attempted": 20,
-      "sources_live": 7,
+      "sources_live": 5,
       "sources_seeded": 3,
       "sources_dormant": 10,
-      "sources_failed": 3,
+      "sources_failed": 5,
       "qc_failures": [],
       "alerts": [
         {
           "severity": "incident",
           "code": "observation_critically_stale",
           "title": "Observation critically stale: ensemble_plume",
-          "detail": "The newest measurement is 184 days old, past the 75-day limit. The feed may be reachable and still not publishing."
+          "detail": "The newest measurement is 185 days old, past the 75-day limit. The feed may be reachable and still not publishing."
         },
         {
           "severity": "incident",
           "code": "observation_critically_stale",
           "title": "Observation critically stale: market_baseline",
-          "detail": "The newest measurement is 159 days old, past the 14-day limit. The feed may be reachable and still not publishing."
+          "detail": "The newest measurement is 160 days old, past the 14-day limit. The feed may be reachable and still not publishing."
         },
         {
           "severity": "standing",
@@ -71,18 +71,18 @@
         }
       ],
       "data_latency_h": {
-        "oni_observed": 0.02,
-        "weekly_nino": 0.02,
+        "oni_observed": 0.31,
+        "weekly_nino": 0.31,
         "ensemble_plume": 0.0,
         "historical_analogs": 0.0,
         "market_baseline": 0.0
       },
       "observation_age_h": {
-        "oni_observed": 1871.0,
-        "weekly_nino": 215.0,
-        "ensemble_plume": 4415.0,
+        "oni_observed": 1886.6,
+        "weekly_nino": 230.6,
+        "ensemble_plume": 4430.6,
         "historical_analogs": null,
-        "market_baseline": 3815.0
+        "market_baseline": 3830.6
       },
       "dataset_provenance": {
         "oni_observed": "live",
@@ -94,6 +94,8 @@
       "notes": [
         "iri_plume: iri_plume: no machine-readable plume available (iri_plume: https://iri.columbia.edu/~forecast/ensofcst/Data/figure4_data.csv unreachable (HTTPSConnectionPool(host='iri.columbia.edu', port=443): Max retries exceeded with url: /~forecast/ensofcst/Data/figure4_data.csv (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)'))))). The dashboard falls back to the stored ensemble summary rather than digitising the published figure.",
         "nmme: dormant (credentials absent; missing NMME_THREDDS_USER, NMME_THREDDS_PASS)",
+        "copernicus_c3s: copernicus_c3s: every request combination was rejected for seasonal-monthly-single-levels.\n  system=51 data_format=netcdf lead=1-6 init=2027-01 -> HTTPError: 400 Client Error: Bad Request for url: https://cds.climate.copernicus.eu/api/retrieve/v1/jobs/fa734559-5d4d-4bd2-bd82-2b43266ba234/results\nThe job has failed\nThe job failed with: MarsRuntimeError\nMARS has returned an error, please check your selection.\nRequest submitted to the MARS server:\n[{'area': ['5.0', '-170.0', '-5.0', '-120.0'], 'class': ['c3'], 'database': 'ecmwf', 'date': ['2027-01-01'], 'expect': ['any'], 'expver': ['1'], 'fcmonth': ['1', '2', '3', '4', '5', '6'], 'levtype': ['sfc'], 'method': ['1'], 'number': ['all'], 'origin': ['ecmf'], 'param': ['34', '172228', '167'], 'stream': ['msmm'], 'system': ['51'], 'time': ['all'], 'type': ['fcmean']}]\nFull error message:\nmars - ERROR  - 20270101.141910 - Mars server task finished in error\nmars - ERROR  - 20270101.141910 - AccessError: Restricted access to current C3S seasonal forecast ECMWF contribution. Please check that your date selection is valid. For more information, visit https://climate.copernicus.eu/seasonal-forecasts [marser-ecmwf]\nmars - ERROR  - 20270101.141910 - Error code is -2\nmars - ERROR  - 20270101.141910 - Request failed\nmars - ERROR  - 20270101.141910 - Some errors reported (last error -2)\n\n  system=51 format=netcdf lead=1-6 init=2027-01 -> HTTPError: 400 Client Error: Bad Request for url: https://cds.climate.copernicus.eu/api/retrieve/v1/jobs/fae4afc3-fdcd-4ade-998d-5c461e0ca385/results\nThe job has failed\nThe 'format' key for requests is deprecated, please use 'data_format' instead. Use of 'format' is no longer part of the system testing, therefore it is not guaranteed to work.\nThe job failed with: MarsRuntimeError\nMARS has returned an error, please check your selection.\nRequest submitted to the MARS server:\n[{'area': ['5.0', '-170.0', '-5.0', '-120.0'], 'class': ['c3'], 'database': 'ecmwf', 'date': ['2027-01-01'], 'expect': ['any'], 'expver': ['1'], 'fcmonth': ['1', '2', '3', '4', '5', '6'], 'levtype': ['sfc'], 'method': ['1'], 'number': ['all'], 'origin': ['ecmf'], 'param': ['34', '172228', '167'], 'stream': ['msmm'], 'system': ['51'], 'time': ['all'], 'type': ['fcmean']}]\nFull error message:\nmars - ERROR  - 20270101.141939 - Mars server task finished in error\nmars - ERROR  - 20270101.141939 - AccessError: Restricted access to current C3S seasonal forecast ECMWF contribution. Please check that your date selection is valid. For more information, visit https://climate.copernicus.eu/seasonal-forecasts [marser-ecmwf]\nmars - ERROR  - 20270101.141939 - Error code is -2\nmars - ERROR  - 20270101.141939 - Request failed\nmars - ERROR  - 20270101.141939 - Some errors reported (last error -2)\n\n  system=5 data_format=netcdf lead=1-6 init=2027-01 -> HTTPError: 400 Client Error: Bad Request for url: https://cds.climate.copernicus.eu/api/retrieve/v1/jobs/5cc3e938-1875-4a7d-bc4a-aecb5fc1fef4/results\nThe job has failed\nThe job failed with: MarsRuntimeError\nMARS has returned an error, please check your selection.\nRequest submitted to the MARS server:\n[{'area': ['5.0', '-170.0', '-5.0', '-120.0'], 'class': ['c3'], 'database': 'ecmwf', 'date': ['2027-01-01'], 'expect': ['any'], 'expver': ['1'], 'fcmonth': ['1', '2', '3', '4', '5', '6'], 'levtype': ['sfc'], 'method': ['1'], 'number': ['all'], 'origin': ['ecmf'], 'param': ['34', '172228', '167'], 'stream': ['msmm'], 'system': ['5'], 'time': ['all'], 'type': ['fcmean']}]\nFull error message:\nmars - ERROR  - 20270101.142010 - Mars server task finished in error\nmars - ERROR  - 20270101.142010 - AccessError: Restricted access to current C3S seasonal forecast ECMWF contribution. Please check that your date selection is valid. For more information, visit https://climate.copernicus.eu/seasonal-forecasts [marser-ecmwf]\nmars - ERROR  - 20270101.142010 - Error code is -2\nmars - ERROR  - 20270101.142010 - Request failed\nmars - ERROR  - 20270101.142010 - Some errors reported (last error -2)\n\n  system=5 format=netcdf lead=1-6 init=2027-01 -> HTTPError: 400 Client Error: Bad Request for url: https://cds.climate.copernicus.eu/api/retrieve/v1/jobs/c7cdfb14-ea0e-408e-9dcc-515930e01060/results\nThe job has failed\nThe job failed with: MarsRuntimeError\nThe 'format' key for requests is deprecated, please use 'data_format' instead. Use of 'format' is no longer part of the system testing, therefore it is not guaranteed to work.\nMARS has returned an error, please check your selection.\nRequest submitted to the MARS server:\n[{'area': ['5.0', '-170.0', '-5.0', '-120.0'], 'class': ['c3'], 'database': 'ecmwf', 'date': ['2027-01-01'], 'expect': ['any'], 'expver': ['1'], 'fcmonth': ['1', '2', '3', '4', '5', '6'], 'levtype': ['sfc'], 'method': ['1'], 'number': ['all'], 'origin': ['ecmf'], 'param': ['34', '172228', '167'], 'stream': ['msmm'], 'system': ['5'], 'time': ['all'], 'type': ['fcmean']}]\nFull error message:\nmars - ERROR  - 20270101.142049 - Mars server task finished in error\nmars - ERROR  - 20270101.142049 - AccessError: Restricted access to current C3S seasonal forecast ECMWF contribution. Please check that your date selection is valid. For more information, visit https://climate.copernicus.eu/seasonal-forecasts [marser-ecmwf]\nmars - ERROR  - 20270101.142049 - Error code is -2\nmars - ERROR  - 20270101.142049 - Request failed\nmars - ERROR  - 20270101.142049 - Some errors reported (last error -2)\n\n  A 400 'invalid combination' means auth and licence are fine and the parameters are not; a 403 means the dataset licence still needs accepting once in the CDS web interface.",
+        "ecmwf_seas5: ecmwf_seas5: every request combination was rejected for seasonal-monthly-single-levels.\n  system=51 data_format=netcdf lead=1-6 init=2027-01 -> HTTPError: 400 Client Error: Bad Request for url: https://cds.climate.copernicus.eu/api/retrieve/v1/jobs/09bd58cd-2567-4318-ad77-f67f6b75cc7e/results\nThe job has failed\nMARS has returned an error, please check your selection.\nRequest submitted to the MARS server:\n[{'area': ['5.0', '-170.0', '-5.0', '-120.0'], 'class': ['c3'], 'database': 'ecmwf', 'date': ['2027-01-01'], 'expect': ['any'], 'expver': ['1'], 'fcmonth': ['1', '2', '3', '4', '5', '6'], 'levtype': ['sfc'], 'method': ['1'], 'number': ['all'], 'origin': ['ecmf'], 'param': ['34'], 'stream': ['msmm'], 'system': ['51'], 'time': ['all'], 'type': ['fcmean']}]\nFull error message:\nmars - ERROR  - 20270101.142106 - Mars server task finished in error\nmars - ERROR  - 20270101.142106 - AccessError: Restricted access to current C3S seasonal forecast ECMWF contribution. Please check that your date selection is valid. For more information, visit https://climate.copernicus.eu/seasonal-forecasts [marser-ecmwf]\nmars - ERROR  - 20270101.142106 - Error code is -2\nmars - ERROR  - 20270101.142106 - Request failed\nmars - ERROR  - 20270101.142106 - Some errors reported (last error -2)\n\nThe job failed with: MarsRuntimeError\n  system=51 format=netcdf lead=1-6 init=2027-01 -> HTTPError: 400 Client Error: Bad Request for url: https://cds.climate.copernicus.eu/api/retrieve/v1/jobs/5b18eb84-4cb7-4dcd-8715-156a5933812d/results\nThe job has failed\nThe 'format' key for requests is deprecated, please use 'data_format' instead. Use of 'format' is no longer part of the system testing, therefore it is not guaranteed to work.\nMARS has returned an error, please check your selection.\nRequest submitted to the MARS server:\n[{'area': ['5.0', '-170.0', '-5.0', '-120.0'], 'class': ['c3'], 'database': 'ecmwf', 'date': ['2027-01-01'], 'expect': ['any'], 'expver': ['1'], 'fcmonth': ['1', '2', '3', '4', '5', '6'], 'levtype': ['sfc'], 'method': ['1'], 'number': ['all'], 'origin': ['ecmf'], 'param': ['34'], 'stream': ['msmm'], 'system': ['51'], 'time': ['all'], 'type': ['fcmean']}]\nFull error message:\nmars - ERROR  - 20270101.142133 - Mars server task finished in error\nmars - ERROR  - 20270101.142133 - AccessError: Restricted access to current C3S seasonal forecast ECMWF contribution. Please check that your date selection is valid. For more information, visit https://climate.copernicus.eu/seasonal-forecasts [marser-ecmwf]\nmars - ERROR  - 20270101.142133 - Error code is -2\nmars - ERROR  - 20270101.142133 - Request failed\nmars - ERROR  - 20270101.142133 - Some errors reported (last error -2)\n\nThe job failed with: MarsRuntimeError\n  system=5 data_format=netcdf lead=1-6 init=2027-01 -> HTTPError: 400 Client Error: Bad Request for url: https://cds.climate.copernicus.eu/api/retrieve/v1/jobs/e4c9a7d5-e70a-4a83-8780-6f839a767a31/results\nThe job has failed\nMARS has returned an error, please check your selection.\nRequest submitted to the MARS server:\n[{'area': ['5.0', '-170.0', '-5.0', '-120.0'], 'class': ['c3'], 'database': 'ecmwf', 'date': ['2027-01-01'], 'expect': ['any'], 'expver': ['1'], 'fcmonth': ['1', '2', '3', '4', '5', '6'], 'levtype': ['sfc'], 'method': ['1'], 'number': ['all'], 'origin': ['ecmf'], 'param': ['34'], 'stream': ['msmm'], 'system': ['5'], 'time': ['all'], 'type': ['fcmean']}]\nFull error message:\nmars - ERROR  - 20270101.142156 - Mars server task finished in error\nmars - ERROR  - 20270101.142156 - AccessError: Restricted access to current C3S seasonal forecast ECMWF contribution. Please check that your date selection is valid. For more information, visit https://climate.copernicus.eu/seasonal-forecasts [marser-ecmwf]\nmars - ERROR  - 20270101.142156 - Error code is -2\nmars - ERROR  - 20270101.142156 - Request failed\nmars - ERROR  - 20270101.142156 - Some errors reported (last error -2)\n\nThe job failed with: MarsRuntimeError\n  system=5 format=netcdf lead=1-6 init=2027-01 -> HTTPError: 400 Client Error: Bad Request for url: https://cds.climate.copernicus.eu/api/retrieve/v1/jobs/63db9174-1a90-4c87-9193-57f03192af2c/results\nThe job has failed\nThe 'format' key for requests is deprecated, please use 'data_format' instead. Use of 'format' is no longer part of the system testing, therefore it is not guaranteed to work.\nMARS has returned an error, please check your selection.\nRequest submitted to the MARS server:\n[{'area': ['5.0', '-170.0', '-5.0', '-120.0'], 'class': ['c3'], 'database': 'ecmwf', 'date': ['2027-01-01'], 'expect': ['any'], 'expver': ['1'], 'fcmonth': ['1', '2', '3', '4', '5', '6'], 'levtype': ['sfc'], 'method': ['1'], 'number': ['all'], 'origin': ['ecmf'], 'param': ['34'], 'stream': ['msmm'], 'system': ['5'], 'time': ['all'], 'type': ['fcmean']}]\nFull error message:\nmars - ERROR  - 20270101.142225 - Mars server task finished in error\nmars - ERROR  - 20270101.142225 - AccessError: Restricted access to current C3S seasonal forecast ECMWF contribution. Please check that your date selection is valid. For more information, visit https://climate.copernicus.eu/seasonal-forecasts [marser-ecmwf]\nmars - ERROR  - 20270101.142225 - Error code is -2\nmars - ERROR  - 20270101.142225 - Request failed\nmars - ERROR  - 20270101.142225 - Some errors reported (last error -2)\n\nThe job failed with: MarsRuntimeError\n  A 400 'invalid combination' means auth and licence are fine and the parameters are not; a 403 means the dataset licence still needs accepting once in the CDS web interface.",
         "jamstec_sintex: dormant (credentials absent; missing JAMSTEC_TOKEN)",
         "bom_access_s: dormant (credentials absent; missing BOM_API_KEY)",
         "era5: unexpected error ValueError(\"did not find a match in any of xarray's currently installed IO backends ['netcdf4']. Consider explicitly selecting one of the installed engines via the ``engine`` parameter, or installing additional IO dependencies, see:\\nhttps://docs.xarray.dev/en/stable/getting-started-guide/installing.html\\nhttps://docs.xarray.dev/en/stable/user-guide/io.html\")",
@@ -120,6 +122,8 @@
       ],
       "failed_sources": [
         "iri_plume",
+        "copernicus_c3s",
+        "ecmwf_seas5",
         "era5",
         "usda_wasde"
       ],
@@ -129,7 +133,7 @@
     }
   },
   "state": {
-    "as_of": "2026-12-31",
+    "as_of": "2027-01-01",
     "current_oni": 2.73,
     "current_oni_season": "SON 2026",
     "current_weekly_nino34": 3.6,
@@ -139,7 +143,7 @@
     "peak_p10": 2.8,
     "peak_p90": 4.4,
     "peak_centre": "2026-12-15",
-    "days_to_peak": -16,
+    "days_to_peak": -17,
     "prob_super": 0.960976619562441,
     "prob_exceed_record": 0.91,
     "n_models": 14,
@@ -8532,6 +8536,8 @@
   "notes": [
     "iri_plume: iri_plume: no machine-readable plume available (iri_plume: https://iri.columbia.edu/~forecast/ensofcst/Data/figure4_data.csv unreachable (HTTPSConnectionPool(host='iri.columbia.edu', port=443): Max retries exceeded with url: /~forecast/ensofcst/Data/figure4_data.csv (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)'))))). The dashboard falls back to the stored ensemble summary rather than digitising the published figure.",
     "nmme: dormant (credentials absent; missing NMME_THREDDS_USER, NMME_THREDDS_PASS)",
+    "copernicus_c3s: copernicus_c3s: every request combination was rejected for seasonal-monthly-single-levels.\n  system=51 data_format=netcdf lead=1-6 init=2027-01 -> HTTPError: 400 Client Error: Bad Request for url: https://cds.climate.copernicus.eu/api/retrieve/v1/jobs/fa734559-5d4d-4bd2-bd82-2b43266ba234/results\nThe job has failed\nThe job failed with: MarsRuntimeError\nMARS has returned an error, please check your selection.\nRequest submitted to the MARS server:\n[{'area': ['5.0', '-170.0', '-5.0', '-120.0'], 'class': ['c3'], 'database': 'ecmwf', 'date': ['2027-01-01'], 'expect': ['any'], 'expver': ['1'], 'fcmonth': ['1', '2', '3', '4', '5', '6'], 'levtype': ['sfc'], 'method': ['1'], 'number': ['all'], 'origin': ['ecmf'], 'param': ['34', '172228', '167'], 'stream': ['msmm'], 'system': ['51'], 'time': ['all'], 'type': ['fcmean']}]\nFull error message:\nmars - ERROR  - 20270101.141910 - Mars server task finished in error\nmars - ERROR  - 20270101.141910 - AccessError: Restricted access to current C3S seasonal forecast ECMWF contribution. Please check that your date selection is valid. For more information, visit https://climate.copernicus.eu/seasonal-forecasts [marser-ecmwf]\nmars - ERROR  - 20270101.141910 - Error code is -2\nmars - ERROR  - 20270101.141910 - Request failed\nmars - ERROR  - 20270101.141910 - Some errors reported (last error -2)\n\n  system=51 format=netcdf lead=1-6 init=2027-01 -> HTTPError: 400 Client Error: Bad Request for url: https://cds.climate.copernicus.eu/api/retrieve/v1/jobs/fae4afc3-fdcd-4ade-998d-5c461e0ca385/results\nThe job has failed\nThe 'format' key for requests is deprecated, please use 'data_format' instead. Use of 'format' is no longer part of the system testing, therefore it is not guaranteed to work.\nThe job failed with: MarsRuntimeError\nMARS has returned an error, please check your selection.\nRequest submitted to the MARS server:\n[{'area': ['5.0', '-170.0', '-5.0', '-120.0'], 'class': ['c3'], 'database': 'ecmwf', 'date': ['2027-01-01'], 'expect': ['any'], 'expver': ['1'], 'fcmonth': ['1', '2', '3', '4', '5', '6'], 'levtype': ['sfc'], 'method': ['1'], 'number': ['all'], 'origin': ['ecmf'], 'param': ['34', '172228', '167'], 'stream': ['msmm'], 'system': ['51'], 'time': ['all'], 'type': ['fcmean']}]\nFull error message:\nmars - ERROR  - 20270101.141939 - Mars server task finished in error\nmars - ERROR  - 20270101.141939 - AccessError: Restricted access to current C3S seasonal forecast ECMWF contribution. Please check that your date selection is valid. For more information, visit https://climate.copernicus.eu/seasonal-forecasts [marser-ecmwf]\nmars - ERROR  - 20270101.141939 - Error code is -2\nmars - ERROR  - 20270101.141939 - Request failed\nmars - ERROR  - 20270101.141939 - Some errors reported (last error -2)\n\n  system=5 data_format=netcdf lead=1-6 init=2027-01 -> HTTPError: 400 Client Error: Bad Request for url: https://cds.climate.copernicus.eu/api/retrieve/v1/jobs/5cc3e938-1875-4a7d-bc4a-aecb5fc1fef4/results\nThe job has failed\nThe job failed with: MarsRuntimeError\nMARS has returned an error, please check your selection.\nRequest submitted to the MARS server:\n[{'area': ['5.0', '-170.0', '-5.0', '-120.0'], 'class': ['c3'], 'database': 'ecmwf', 'date': ['2027-01-01'], 'expect': ['any'], 'expver': ['1'], 'fcmonth': ['1', '2', '3', '4', '5', '6'], 'levtype': ['sfc'], 'method': ['1'], 'number': ['all'], 'origin': ['ecmf'], 'param': ['34', '172228', '167'], 'stream': ['msmm'], 'system': ['5'], 'time': ['all'], 'type': ['fcmean']}]\nFull error message:\nmars - ERROR  - 20270101.142010 - Mars server task finished in error\nmars - ERROR  - 20270101.142010 - AccessError: Restricted access to current C3S seasonal forecast ECMWF contribution. Please check that your date selection is valid. For more information, visit https://climate.copernicus.eu/seasonal-forecasts [marser-ecmwf]\nmars - ERROR  - 20270101.142010 - Error code is -2\nmars - ERROR  - 20270101.142010 - Request failed\nmars - ERROR  - 20270101.142010 - Some errors reported (last error -2)\n\n  system=5 format=netcdf lead=1-6 init=2027-01 -> HTTPError: 400 Client Error: Bad Request for url: https://cds.climate.copernicus.eu/api/retrieve/v1/jobs/c7cdfb14-ea0e-408e-9dcc-515930e01060/results\nThe job has failed\nThe job failed with: MarsRuntimeError\nThe 'format' key for requests is deprecated, please use 'data_format' instead. Use of 'format' is no longer part of the system testing, therefore it is not guaranteed to work.\nMARS has returned an error, please check your selection.\nRequest submitted to the MARS server:\n[{'area': ['5.0', '-170.0', '-5.0', '-120.0'], 'class': ['c3'], 'database': 'ecmwf', 'date': ['2027-01-01'], 'expect': ['any'], 'expver': ['1'], 'fcmonth': ['1', '2', '3', '4', '5', '6'], 'levtype': ['sfc'], 'method': ['1'], 'number': ['all'], 'origin': ['ecmf'], 'param': ['34', '172228', '167'], 'stream': ['msmm'], 'system': ['5'], 'time': ['all'], 'type': ['fcmean']}]\nFull error message:\nmars - ERROR  - 20270101.142049 - Mars server task finished in error\nmars - ERROR  - 20270101.142049 - AccessError: Restricted access to current C3S seasonal forecast ECMWF contribution. Please check that your date selection is valid. For more information, visit https://climate.copernicus.eu/seasonal-forecasts [marser-ecmwf]\nmars - ERROR  - 20270101.142049 - Error code is -2\nmars - ERROR  - 20270101.142049 - Request failed\nmars - ERROR  - 20270101.142049 - Some errors reported (last error -2)\n\n  A 400 'invalid combination' means auth and licence are fine and the parameters are not; a 403 means the dataset licence still needs accepting once in the CDS web interface.",
+    "ecmwf_seas5: ecmwf_seas5: every request combination was rejected for seasonal-monthly-single-levels.\n  system=51 data_format=netcdf lead=1-6 init=2027-01 -> HTTPError: 400 Client Error: Bad Request for url: https://cds.climate.copernicus.eu/api/retrieve/v1/jobs/09bd58cd-2567-4318-ad77-f67f6b75cc7e/results\nThe job has failed\nMARS has returned an error, please check your selection.\nRequest submitted to the MARS server:\n[{'area': ['5.0', '-170.0', '-5.0', '-120.0'], 'class': ['c3'], 'database': 'ecmwf', 'date': ['2027-01-01'], 'expect': ['any'], 'expver': ['1'], 'fcmonth': ['1', '2', '3', '4', '5', '6'], 'levtype': ['sfc'], 'method': ['1'], 'number': ['all'], 'origin': ['ecmf'], 'param': ['34'], 'stream': ['msmm'], 'system': ['51'], 'time': ['all'], 'type': ['fcmean']}]\nFull error message:\nmars - ERROR  - 20270101.142106 - Mars server task finished in error\nmars - ERROR  - 20270101.142106 - AccessError: Restricted access to current C3S seasonal forecast ECMWF contribution. Please check that your date selection is valid. For more information, visit https://climate.copernicus.eu/seasonal-forecasts [marser-ecmwf]\nmars - ERROR  - 20270101.142106 - Error code is -2\nmars - ERROR  - 20270101.142106 - Request failed\nmars - ERROR  - 20270101.142106 - Some errors reported (last error -2)\n\nThe job failed with: MarsRuntimeError\n  system=51 format=netcdf lead=1-6 init=2027-01 -> HTTPError: 400 Client Error: Bad Request for url: https://cds.climate.copernicus.eu/api/retrieve/v1/jobs/5b18eb84-4cb7-4dcd-8715-156a5933812d/results\nThe job has failed\nThe 'format' key for requests is deprecated, please use 'data_format' instead. Use of 'format' is no longer part of the system testing, therefore it is not guaranteed to work.\nMARS has returned an error, please check your selection.\nRequest submitted to the MARS server:\n[{'area': ['5.0', '-170.0', '-5.0', '-120.0'], 'class': ['c3'], 'database': 'ecmwf', 'date': ['2027-01-01'], 'expect': ['any'], 'expver': ['1'], 'fcmonth': ['1', '2', '3', '4', '5', '6'], 'levtype': ['sfc'], 'method': ['1'], 'number': ['all'], 'origin': ['ecmf'], 'param': ['34'], 'stream': ['msmm'], 'system': ['51'], 'time': ['all'], 'type': ['fcmean']}]\nFull error message:\nmars - ERROR  - 20270101.142133 - Mars server task finished in error\nmars - ERROR  - 20270101.142133 - AccessError: Restricted access to current C3S seasonal forecast ECMWF contribution. Please check that your date selection is valid. For more information, visit https://climate.copernicus.eu/seasonal-forecasts [marser-ecmwf]\nmars - ERROR  - 20270101.142133 - Error code is -2\nmars - ERROR  - 20270101.142133 - Request failed\nmars - ERROR  - 20270101.142133 - Some errors reported (last error -2)\n\nThe job failed with: MarsRuntimeError\n  system=5 data_format=netcdf lead=1-6 init=2027-01 -> HTTPError: 400 Client Error: Bad Request for url: https://cds.climate.copernicus.eu/api/retrieve/v1/jobs/e4c9a7d5-e70a-4a83-8780-6f839a767a31/results\nThe job has failed\nMARS has returned an error, please check your selection.\nRequest submitted to the MARS server:\n[{'area': ['5.0', '-170.0', '-5.0', '-120.0'], 'class': ['c3'], 'database': 'ecmwf', 'date': ['2027-01-01'], 'expect': ['any'], 'expver': ['1'], 'fcmonth': ['1', '2', '3', '4', '5', '6'], 'levtype': ['sfc'], 'method': ['1'], 'number': ['all'], 'origin': ['ecmf'], 'param': ['34'], 'stream': ['msmm'], 'system': ['5'], 'time': ['all'], 'type': ['fcmean']}]\nFull error message:\nmars - ERROR  - 20270101.142156 - Mars server task finished in error\nmars - ERROR  - 20270101.142156 - AccessError: Restricted access to current C3S seasonal forecast ECMWF contribution. Please check that your date selection is valid. For more information, visit https://climate.copernicus.eu/seasonal-forecasts [marser-ecmwf]\nmars - ERROR  - 20270101.142156 - Error code is -2\nmars - ERROR  - 20270101.142156 - Request failed\nmars - ERROR  - 20270101.142156 - Some errors reported (last error -2)\n\nThe job failed with: MarsRuntimeError\n  system=5 format=netcdf lead=1-6 init=2027-01 -> HTTPError: 400 Client Error: Bad Request for url: https://cds.climate.copernicus.eu/api/retrieve/v1/jobs/63db9174-1a90-4c87-9193-57f03192af2c/results\nThe job has failed\nThe 'format' key for requests is deprecated, please use 'data_format' instead. Use of 'format' is no longer part of the system testing, therefore it is not guaranteed to work.\nMARS has returned an error, please check your selection.\nRequest submitted to the MARS server:\n[{'area': ['5.0', '-170.0', '-5.0', '-120.0'], 'class': ['c3'], 'database': 'ecmwf', 'date': ['2027-01-01'], 'expect': ['any'], 'expver': ['1'], 'fcmonth': ['1', '2', '3', '4', '5', '6'], 'levtype': ['sfc'], 'method': ['1'], 'number': ['all'], 'origin': ['ecmf'], 'param': ['34'], 'stream': ['msmm'], 'system': ['5'], 'time': ['all'], 'type': ['fcmean']}]\nFull error message:\nmars - ERROR  - 20270101.142225 - Mars server task finished in error\nmars - ERROR  - 20270101.142225 - AccessError: Restricted access to current C3S seasonal forecast ECMWF contribution. Please check that your date selection is valid. For more information, visit https://climate.copernicus.eu/seasonal-forecasts [marser-ecmwf]\nmars - ERROR  - 20270101.142225 - Error code is -2\nmars - ERROR  - 20270101.142225 - Request failed\nmars - ERROR  - 20270101.142225 - Some errors reported (last error -2)\n\nThe job failed with: MarsRuntimeError\n  A 400 'invalid combination' means auth and licence are fine and the parameters are not; a 403 means the dataset licence still needs accepting once in the CDS web interface.",
     "jamstec_sintex: dormant (credentials absent; missing JAMSTEC_TOKEN)",
     "bom_access_s: dormant (credentials absent; missing BOM_API_KEY)",
     "era5: unexpected error ValueError(\"did not find a match in any of xarray's currently installed IO backends ['netcdf4']. Consider explicitly selecting one of the installed engines via the ``engine`` parameter, or installing additional IO dependencies, see:\\nhttps://docs.xarray.dev/en/stable/getting-started-guide/installing.html\\nhttps://docs.xarray.dev/en/stable/user-guide/io.html\")",
@@ -8549,13 +8555,13 @@
       "severity": "incident",
       "code": "observation_critically_stale",
       "title": "Observation critically stale: ensemble_plume",
-      "detail": "The newest measurement is 184 days old, past the 75-day limit. The feed may be reachable and still not publishing."
+      "detail": "The newest measurement is 185 days old, past the 75-day limit. The feed may be reachable and still not publishing."
     },
     {
       "severity": "incident",
       "code": "observation_critically_stale",
       "title": "Observation critically stale: market_baseline",
-      "detail": "The newest measurement is 159 days old, past the 14-day limit. The feed may be reachable and still not publishing."
+      "detail": "The newest measurement is 160 days old, past the 14-day limit. The feed may be reachable and still not publishing."
     },
     {
       "severity": "standing",
